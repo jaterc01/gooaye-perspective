@@ -2313,3 +2313,31 @@ When order visibility and funding conditions are unclear, keep liquidity, reduce
 ## 200. Management alignment and repeatable process
 
 Company buybacks or management co-investment can be useful alignment signals, but they do not erase execution risk. Judge an investing method across repeated decisions and changing regimes rather than declaring it correct or wrong from one drawdown.
+
+## EP719 model mapping
+
+- The half-marathon training block, pacing, functional training and recovery map to Model 201: convert an ambitious target into a staged plan with recovery and injury gates rather than treating one result as permanent capacity.
+- Buffett, value versus momentum, the dislike of oversized stop-losses and checking owners or management map to Model 202: labels are secondary to price, quality, holding cost, integrity and the size of the capital base.
+- FCC approval numbers, Falcon cadence and the risk of extrapolating a headline into future revenue map to Model 203: separate paper capacity, actual delivery, utilization and revenue recognition.
+- Market commentary versus an accountable operator's statement maps to Model 204: weight skin in the game, then test the claim against orders, price, utilization, legal exposure and cash flow.
+- Persistent shortages alongside falling memory or component stocks map to Model 205: supply tightness can coexist with a leadership rotation when valuation, expectations and market attention have moved on.
+
+## 201. Staged challenge and recovery
+
+A difficult goal becomes repeatable when it is translated into training volume, intensity, pacing, recovery and an injury gate. Use the result as evidence of improved capacity, not permission to remove the safety boundary or assume every person has the same baseline.
+
+## 202. Method labels versus price, quality and holding cost
+
+Value and momentum are not opposing tribes. A decision still needs a price range, business quality, management integrity, shareholder structure, capital-base constraint and a holding cost that the investor can survive; the label is only a starting description.
+
+## 203. Approved capacity versus delivery cadence
+
+An approval, launch count or technical roadmap is potential capacity, not delivered revenue. Check construction, launch cadence, utilization, customer demand, qualification, timing and recognition before spreading a headline across several years of forecasts.
+
+## 204. Skin in the game as a signal, not a conclusion
+
+An operator who bears legal, capital and execution consequences may have stronger information than an anonymous commentator, but incentives can still bias the claim. Use responsibility as a weighting factor, then verify with orders, prices, utilization, contracts, cash flow and subsequent delivery.
+
+## 205. Shortage persistence versus leadership rotation
+
+A component can remain scarce while its stock falls or stops leading because pricing, estimates, valuation or market attention have changed. Separate physical supply, order timing, realized price, earnings expectations and relative strength before calling the correction irrational or the old leader back.

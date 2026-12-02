@@ -4,8 +4,8 @@
 
 - Workspace: `C:\Users\jater\Desktop\Project\googye`
 - Corpus: `C:\Users\jater\Desktop\Project\googye\transcrib\gooaye`
-- Files inspected: EP1-EP718 Markdown transcripts; public-synced Markdown currently reaches EP711, with EP712-EP718 sourced from public unofficial transcripts.
-- Count observed after refresh on 2026-11-28: 718 top-level Markdown transcripts through `EP718.md`; earlier duplicated archive files may still exist under `EP001-EP642`.
+- Files inspected: EP1-EP719 Markdown transcripts; public-synced Markdown currently reaches EP711, with EP712-EP719 sourced from public unofficial transcripts.
+- Count observed after refresh on 2026-12-02: 719 top-level Markdown transcripts through `EP719.md`; earlier duplicated archive files may still exist under `EP001-EP642`.
 
 ## Latest transcript refresh: 2026-10-07
 
@@ -1180,3 +1180,12 @@ Result:
 - The public Gooaye Notes page [`EP715`](https://gooaye-notes.com/ep/715?tab=tx) supplied 96 timestamped AI-generated transcript paragraphs for the 2026-11-18 episode `🥐 回去唐門找尋溫暖`. It was synchronized into `EP715.md` with its source URL and non-official disclaimer.
 - EP715 is public-source synced, so no new SoundOn MP3, `EP715.raw.txt` or `EP715.raw.json` was generated. Existing EP697-EP713 temporary MP3s remain retained until Hermes verification succeeds.
 - The Gooaye Notes transcript has not received line-by-line human audio review. Residual risk remains for names, English, exact figures, sponsor wording, stock IDs, jokes, family passages and market rumors; replace or reconcile it if a more authoritative transcript appears.
+
+## Latest transcript refresh: 2026-12-02
+
+- The local corpus now contains continuous Markdown transcripts from EP1 through EP719. The established `whatmkreallysaid.com/episodes.json` index still ends at EP711.
+- SoundOn published `EP719 | garmin run 21k 02:08:28` at `2026-12-02T07:07:37Z`; its public enclosure is 3037 seconds and GUID `e195a355-fec5-4ef8-a96d-f959a6277d93`. Apple Podcasts Taiwan shows EP719 and 719 total episodes; Apple lookup still reports `trackCount=718`.
+- The public [Gooaye Notes EP719 page](https://gooaye-notes.com/ep/719?tab=tx) supplied 95 timestamped AI-generated transcript paragraphs for `半馬心得、巴菲特影響與AI盤勢調整`, and the existing parser synchronized them into `EP719.md`.
+- EP719 is public-source synced, so no new SoundOn MP3, `EP719.raw.txt` or `EP719.raw.json` was generated. Existing EP697-EP713 temporary MP3s remain retained until Hermes verification succeeds.
+- EP719 extends the skill with staged training and recovery, value/momentum labels versus price and quality, approved-capacity versus delivery cadence, management skin in the game, and shortage persistence versus leadership rotation.
+- The Gooaye Notes transcript has not received line-by-line human audio review. Residual risk remains for sponsor wording, proper nouns, English terms, exact figures, stock IDs, health details, SpaceX/NVIDIA/compute claims and market rumors; replace or reconcile it if a more authoritative transcript appears.

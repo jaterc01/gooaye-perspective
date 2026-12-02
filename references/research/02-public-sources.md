@@ -615,3 +615,16 @@ Interpretation boundary:
 
 - EP715 identity and timing are supported by Apple and the public transcript page. Its transcript wording is not official and should not be treated as verified evidence for exact names, figures, sponsor claims, stock IDs or market rumors.
 - Because a public full-text source was available, the local update used that text and did not download or machine-transcribe the MP3. Existing MP3 cleanup remains conditional on GitHub and Hermes verification.
+
+## Latest public-source check: 2026-12-02
+
+- [`whatmkreallysaid.com/episodes.json`](https://whatmkreallysaid.com/episodes.json) remains at 711 transcript entries and does not list EP719.
+- [SoundOn RSS](https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml) exposes 719 items. The latest item is `EP719 | garmin run 21k 02:08:28`, published `2026-12-02T07:07:37Z`, GUID `e195a355-fec5-4ef8-a96d-f959a6277d93`, duration 3037 seconds, with a new MP3 enclosure.
+- [Apple Podcasts Taiwan](https://podcasts.apple.com/tw/podcast/gooaye-%E8%82%A1%E7%99%8C/id1500839292) exposes EP719 and 719 total episodes. The [Apple lookup API](https://itunes.apple.com/lookup?id=1500839292&entity=podcast) still reports `trackCount=718`, so SoundOn and the public Apple page are the current publication-count anchors.
+- The public [Gooaye Notes EP719 page](https://gooaye-notes.com/ep/719?tab=tx) identifies `半馬心得、巴菲特影響與AI盤勢調整` and provides 95 timestamped AI-generated paragraphs. It is explicitly unofficial and warns of omissions or mishearing.
+
+Interpretation boundary:
+
+- SoundOn and Apple confirm episode identity, timing and metadata; they do not verify every transcript sentence or any investment, health, family or market claim.
+- EP719's public text is useful for perspective extraction, not exact evidence. Verify sponsor wording, proper nouns, figures, stock IDs, health details, SpaceX/NVIDIA/compute claims and market rumors against the audio or first-party sources.
+- Because a public full-text source was available, the local update used that text and did not download or machine-transcribe the MP3. Existing MP3 cleanup remains conditional on GitHub and Hermes verification.

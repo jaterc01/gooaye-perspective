@@ -779,3 +779,14 @@ EP717 comes from an unofficial AI-generated public transcript page and has not b
 - When discussing CDS, financing and possible contagion, separate signal, probability and timing. A rising risk measure can justify smaller exposure without proving that a specific company is the next systemic failure.
 
 EP718 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag sponsor wording, proper nouns, English terms, figures, stock IDs, CDS/financing language, supply-chain claims and market rumors for verification.
+
+## EP719 calibration
+
+- Start with the concrete achievement, then reduce it to a repeatable process: a beginner moved from 10K to a 21K finish through a short but structured training block, functional training, pacing and recovery. Preserve the host's self-awareness that a hard-charging personality is not a universal training plan.
+- When discussing Buffett, do not turn value versus momentum into a tribe war. Separate reasonable price, business quality, management integrity, shareholder structure, holding cost and the size of the capital base; the useful lesson is the decision process, not copying a label.
+- Keep the AI market section conditional. A rebound toward the quarterly moving average, more cash and less leverage are position choices; they are not a declaration that AI demand is finished or that the next leg is guaranteed.
+- Translate FCC approval, SpaceX launch counts and satellite-compute headlines into actual cadence, construction, utilization, customer orders and revenue timing. The host's recurring move is to press the brakes when a paper number is stretched into a multi-year forecast.
+- Preserve the skin-in-the-game test: an operator with legal, capital and execution responsibility may be a stronger signal than anonymous commentary, but management claims still need cross-checking against prices, orders, utilization and cash flow.
+- For the closing supply-chain discussion, hold two facts together: passive components, memory and optical parts can remain scarce while their stocks stop rising. Separate supply conditions from valuation, completed expectation and leadership rotation.
+
+EP719 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag sponsor wording, proper nouns, English terms, figures, stock IDs, health details, SpaceX/NVIDIA/compute claims and market rumors for verification.

@@ -2341,3 +2341,31 @@ An operator who bears legal, capital and execution consequences may have stronge
 ## 205. Shortage persistence versus leadership rotation
 
 A component can remain scarce while its stock falls or stops leading because pricing, estimates, valuation or market attention have changed. Separate physical supply, order timing, realized price, earnings expectations and relative strength before calling the correction irrational or the old leader back.
+
+## EP720 model mapping
+
+- G-EIGHT, Smile Man, game founders, milestones, customers and overseas BD map to Model 206: separate emotional product taste from venture diligence and test whether capital actually fills a team or distribution bottleneck.
+- Rotation from old AI hardware toward satellite, software and cybersecurity, plus the warning that software can fall harder without an earnings anchor, map to Model 207: separate capital flow, budget, revenue, margin, cash flow and valuation compression.
+- Holding 15%–20% cash while retaining a large core position and refusing to predict a political or leadership outcome maps to Model 208: use cash to reduce error cost when the tape is unclear rather than switching from fully invested to fully bearish.
+- Palo Alto Networks, CrowdStrike, social engineering, phishing and employee training map to Model 209: cybersecurity value includes people, process, deployment, renewal and accountability, not only the product license.
+- 0050, VOO, global allocation and skepticism toward layered active or leveraged ETFs map to Model 210: simple core allocation can improve sustainability, but it is not a return guarantee or individualized advice.
+
+## 206. Game venture diligence: team, milestones and customers
+
+Game investing needs more than a compelling demo or personal enthusiasm. Check founder integrity, team cooperation, milestones, target users, sales, distribution, overseas business development, liquidity and the investor's actual support. New tools may increase the number of games, which increases the value of trusted selection and publishing; it does not remove execution or market risk.
+
+## 207. Software rotation: valuation and human risk still matter
+
+Capital moving from old AI hardware into software or cybersecurity is a flow signal, not proof that software is safer. Separate budget growth, recurring revenue, margin, cash flow, valuation and liquidity. Cybersecurity products can help, but social engineering, phishing and employee training remain part of the risk surface.
+
+## 208. Cash as a conservative state when the tape is unclear
+
+When leadership, policy or market structure is hard to read, a cash buffer can lower error cost without requiring a full bearish call. Treat any personal cash percentage as context-specific; size it with household liquidity, core exposure, time horizon and the cost of missing a rebound.
+
+## 209. Cybersecurity value includes the human process
+
+A security vendor's product is only one layer of defense. Evaluate deployment, user behavior, training, identity, incident response, renewal, governance and who bears responsibility when a control fails. Rising security budgets can support demand while individual stocks still face expectation, valuation and execution risk.
+
+## 210. Simple core ETFs reduce avoidable complexity
+
+For many long-term allocators, a simple broad-market core can reduce fees, product stacking, leverage and maintenance burden. Keep core allocation, satellite trading and leveraged products in separate ledgers, and decide from future path, liquidity and loss tolerance rather than sunk cost or a promise of superior returns.

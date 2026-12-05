@@ -4,8 +4,8 @@
 
 - Workspace: `C:\Users\jater\Desktop\Project\googye`
 - Corpus: `C:\Users\jater\Desktop\Project\googye\transcrib\gooaye`
-- Files inspected: EP1-EP719 Markdown transcripts; public-synced Markdown currently reaches EP711, with EP712-EP719 sourced from public unofficial transcripts.
-- Count observed after refresh on 2026-12-02: 719 top-level Markdown transcripts through `EP719.md`; earlier duplicated archive files may still exist under `EP001-EP642`.
+- Files inspected: EP1-EP720 Markdown transcripts; public-synced Markdown currently reaches EP711, with EP712-EP720 sourced from public unofficial transcripts.
+- Count observed after refresh on 2026-12-05: 720 top-level Markdown transcripts through `EP720.md`; earlier duplicated archive files may still exist under `EP001-EP642`.
 
 ## Latest transcript refresh: 2026-10-07
 
@@ -1189,3 +1189,12 @@ Result:
 - EP719 is public-source synced, so no new SoundOn MP3, `EP719.raw.txt` or `EP719.raw.json` was generated. Existing EP697-EP713 temporary MP3s remain retained until Hermes verification succeeds.
 - EP719 extends the skill with staged training and recovery, value/momentum labels versus price and quality, approved-capacity versus delivery cadence, management skin in the game, and shortage persistence versus leadership rotation.
 - The Gooaye Notes transcript has not received line-by-line human audio review. Residual risk remains for sponsor wording, proper nouns, English terms, exact figures, stock IDs, health details, SpaceX/NVIDIA/compute claims and market rumors; replace or reconcile it if a more authoritative transcript appears.
+
+## Latest transcript refresh: 2026-12-05
+
+- The local corpus now contains continuous Markdown transcripts from EP1 through EP720. The established `whatmkreallysaid.com/episodes.json` index still ends at EP711.
+- SoundOn published `EP720 | 🌰` at `2026-12-05T07:47:13Z`; its GUID is `34ad139f-8903-488a-9555-bc258aa8d6d6` and it has a new MP3 enclosure. Apple Podcasts public metadata shows EP720, while the Apple lookup endpoint still reports `trackCount=719`.
+- The public [Gooaye Notes EP720 page](https://gooaye-notes.com/ep/720?tab=tx) supplied 93 timestamped AI-generated transcript paragraphs covering about 50:48. The existing parser synchronized them into `EP720.md`.
+- EP720 is public-source synced, so no new SoundOn MP3, `EP720.raw.txt` or `EP720.raw.json` was generated. No new temporary MP3 needs cleanup for this episode; previous retained MP3s remain conditional on Hermes verification.
+- EP720 extends the skill with game-venture diligence, cash as a conservative mode when the tape is unclear, software/security valuation risk, human-process limits in cybersecurity, and simple core ETF allocation.
+- The Gooaye Notes transcript has not received line-by-line human audio review. Residual risk remains for sponsor wording, game and company names, English terms, exact figures, stock IDs, security claims, family passages and market rumors; replace or reconcile it if a more authoritative transcript appears.

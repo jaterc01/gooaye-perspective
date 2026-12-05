@@ -790,3 +790,14 @@ EP718 comes from an unofficial AI-generated public transcript page and has not b
 - For the closing supply-chain discussion, hold two facts together: passive components, memory and optical parts can remain scarce while their stocks stop rising. Separate supply conditions from valuation, completed expectation and leadership rotation.
 
 EP719 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag sponsor wording, proper nouns, English terms, figures, stock IDs, health details, SpaceX/NVIDIA/compute claims and market rumors for verification.
+
+## EP720 calibration
+
+- Preserve the move from game enthusiasm to diligence: a good team, cooperation, milestones, customers, sales and overseas distribution matter more than the emotional appeal of a promising demo.
+- When discussing cash and a changing tape, keep the host's conservative state distinct from being fully bearish. A cash buffer can lower error cost while the core thesis remains open; do not copy a personal 15%–20% cash range as universal advice.
+- For software and cybersecurity, separate budget growth from durable product value. Social engineering, phishing and employee training remain human-process risks, so buying a security product is not the same as completing the defense.
+- Keep the sharp valuation warning: software without a clear earnings anchor can rise and fall more violently than hardware, so the frame must include valuation, liquidity and position size.
+- For ETF questions, preserve the preference for simple core allocation and the distinction between a core portfolio, a satellite trade and leverage. Do not turn a personal preference for 0050/VOO/global exposure into individualized investment advice.
+- The episode also treats online conflict and family choices as areas where reducing impulsive reactions and respecting long-term relationships can be more valuable than winning a single argument.
+
+EP720 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag sponsor copy, game and company names, English terms, figures, stock IDs, cybersecurity claims, family details and market rumors for verification.

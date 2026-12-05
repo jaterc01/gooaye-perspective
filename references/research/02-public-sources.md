@@ -628,3 +628,16 @@ Interpretation boundary:
 - SoundOn and Apple confirm episode identity, timing and metadata; they do not verify every transcript sentence or any investment, health, family or market claim.
 - EP719's public text is useful for perspective extraction, not exact evidence. Verify sponsor wording, proper nouns, figures, stock IDs, health details, SpaceX/NVIDIA/compute claims and market rumors against the audio or first-party sources.
 - Because a public full-text source was available, the local update used that text and did not download or machine-transcribe the MP3. Existing MP3 cleanup remains conditional on GitHub and Hermes verification.
+
+## Latest public-source check: 2026-12-05
+
+- [`whatmkreallysaid.com/episodes.json`](https://whatmkreallysaid.com/episodes.json) remains at 711 transcript entries and does not list EP720.
+- [SoundOn RSS](https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml) exposes 720 items. The latest item is `EP720 | 🌰`, published `2026-12-05T07:47:13Z`, GUID `34ad139f-8903-488a-9555-bc258aa8d6d6`, with a new MP3 enclosure.
+- [Apple Podcasts Taiwan](https://podcasts.apple.com/tw/podcast/gooaye-%E8%82%A1%E7%99%8C/id1500839292) exposes EP720. The [Apple lookup API](https://itunes.apple.com/lookup?id=1500839292&entity=podcast) still reports `trackCount=719`, so SoundOn and the public Apple page are the current publication-count anchors.
+- The public [Gooaye Notes EP720 page](https://gooaye-notes.com/ep/720?tab=tx) identifies `遊戲投資、資金轉向軟體資安與Q&A` and provides 93 timestamped AI-generated paragraphs covering about 50:48. It is explicitly unofficial and warns of omissions or mishearing.
+
+Interpretation boundary:
+
+- SoundOn and Apple confirm episode identity and timing; they do not verify every transcript sentence or any investment, health, family or market claim.
+- EP720's public text is useful for perspective extraction, not exact evidence. Verify sponsor wording, game and company names, English terms, figures, stock IDs, cybersecurity claims and market rumors against the audio or first-party sources.
+- Because a public full-text source was available, the local update used that text and did not download or machine-transcribe the MP3. Existing MP3 cleanup remains conditional on GitHub and Hermes verification.

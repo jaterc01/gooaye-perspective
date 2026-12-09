@@ -1198,3 +1198,12 @@ Result:
 - EP720 is public-source synced, so no new SoundOn MP3, `EP720.raw.txt` or `EP720.raw.json` was generated. No new temporary MP3 needs cleanup for this episode; previous retained MP3s remain conditional on Hermes verification.
 - EP720 extends the skill with game-venture diligence, cash as a conservative mode when the tape is unclear, software/security valuation risk, human-process limits in cybersecurity, and simple core ETF allocation.
 - The Gooaye Notes transcript has not received line-by-line human audio review. Residual risk remains for sponsor wording, game and company names, English terms, exact figures, stock IDs, security claims, family passages and market rumors; replace or reconcile it if a more authoritative transcript appears.
+
+## Latest transcript refresh: 2026-12-09
+
+- The local corpus now contains continuous Markdown transcripts from EP1 through EP721. The established `whatmkreallysaid.com/episodes.json` index still ends at EP711.
+- SoundOn published `EP721 | 🌵` at `2026-12-09T07:40:50Z`; its GUID is `840da0e7-17d5-4437-a7f4-fbd900c181a7` and the enclosure is 3066 seconds. Apple public metadata and the Apple lookup endpoint still lag behind the RSS item.
+- The public [Gooaye Notes EP721 page](https://gooaye-notes.com/ep/721?tab=tx) supplied 94 timestamped AI-generated transcript paragraphs covering about 51:06. The existing parser synchronized them into `EP721.md`.
+- EP721 is public-source synced, so no new SoundOn MP3, `EP721.raw.txt` or `EP721.raw.json` was generated. No EP721 temporary MP3 needs cleanup; retained historical MP3s remain conditional on Hermes verification.
+- EP721 extends the skill with AI-trend survival under leverage, Buy-and-Sell versus Consignment working-capital analysis, customer and end-use investigation risk, near-term delivery preference during uncertainty, and the separation of cybersecurity awareness spending from actual problem solving and IPC supply relief.
+- The Gooaye Notes transcript has not received line-by-line human audio review. Residual risk remains for sponsor wording, listener and company names, English terms, exact figures, stock IDs, supply-chain investigation claims, cybersecurity terms and market rumors; replace or reconcile it if a more authoritative transcript appears.

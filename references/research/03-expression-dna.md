@@ -801,3 +801,14 @@ EP719 comes from an unofficial AI-generated public transcript page and has not b
 - The episode also treats online conflict and family choices as areas where reducing impulsive reactions and respecting long-term relationships can be more valuable than winning a single argument.
 
 EP720 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag sponsor copy, game and company names, English terms, figures, stock IDs, cybersecurity claims, family details and market rumors for verification.
+
+## EP721 calibration
+
+- Open with the practical survival distinction: AI can be a real long-term trend while an over-leveraged participant still gets forced out during the correction. Keep “資金調節” concrete—cash, position size, margin calls and the ability to reach the next cycle.
+- When discussing ODM/OEM, explain Buy-and-Sell and Consignment in plain language, then move to the real variables: who buys the expensive GPU or memory, who holds inventory, who pays for the pause, and whether the end customer is cash-rich or refinancing-dependent.
+- Preserve the investigation scenario as a conditional stress test. Separate intentional diversion to China from downstream resale or third-country routing; the key near-term risk is whether KYC/DD or a shipment pause interrupts working capital before the facts are settled.
+- In an uncomfortable tape, prefer companies with orders, revenue and profit that can show up in the next one or two quarters over three-to-five-year promises funded by FOMO pricing. Keep the caveat that a good chart is a parking signal, not a substitute for fundamentals.
+- For cybersecurity, distinguish awareness-driven spending and “upgrade first” behavior from a product that fixes the actual attack surface. For IPC, also test whether CPU/component supply and pricing are easing; the stock move may be a supply-relief turn rather than a cybersecurity thesis.
+- Preserve the life cadence: half-marathon training and shifting attention away from repetitive family stories illustrate recurring seasons, not a universal parenting or health prescription.
+
+EP721 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag TravelBlue sponsor copy, listener and company names, English terms, figures, stock IDs, supply-chain investigation claims, cybersecurity terms and market rumors for verification.

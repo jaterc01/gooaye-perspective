@@ -2369,3 +2369,31 @@ A security vendor's product is only one layer of defense. Evaluate deployment, u
 ## 210. Simple core ETFs reduce avoidable complexity
 
 For many long-term allocators, a simple broad-market core can reduce fees, product stacking, leverage and maintenance burden. Keep core allocation, satellite trading and leveraged products in separate ledgers, and decide from future path, liquidity and loss tolerance rather than sunk cost or a promise of superior returns.
+
+## EP721 model mapping
+
+- AI long-term reality, the Singularity narrative and forced-liquidation examples map to Model 211: a correct direction does not make an oversized position survivable; capital control determines who remains in the game.
+- ODM/OEM Buy-and-Sell versus Consignment, customer cash strength and inventory exposure map to Model 212: analyze who buys the expensive components, who owns the working capital and who absorbs a shipment pause.
+- US investigation, end-user traceability, KYC/DD and possible shipment suspension map to Model 213: separate intentional diversion, downstream resale, compliance uncertainty and working-capital interruption before judging the whole supply chain.
+- FOMO pricing, one-to-two-quarter delivery and distant three-to-five-year promises map to Model 214: uncertain markets may pay for near-term results, while shortage-driven pricing can reverse when urgency fades.
+- Cybersecurity awareness spending, generic security hardware, post-quantum themes and IPC supply relief map to Model 215: distinguish theme-driven capex from actual defense, CPU/component availability, pricing, shipments and margin.
+
+## 211. AI can be real while leverage still loses
+
+A durable technology trend does not protect an over-leveraged participant from margin calls or forced selling. Separate the long-term demand thesis from position size, cash, collateral and the path that determines whether the investor reaches the next cycle.
+
+## 212. ODM/OEM risk sits in the customer and transaction model
+
+Buy-and-Sell can inflate revenue while tying up more working capital; Consignment can leave expensive components with the customer while the assembler earns a service fee. Then check customer cash strength, cancellation rights, inventory, margin and delivery dependence—“OEM/ODM” alone is not a risk conclusion.
+
+## 213. Investigation risk is a cash-flow stress test
+
+End-use investigations can affect a Taiwanese supplier even when the supplier did not intentionally divert goods. Separate deliberate routing from downstream resale or third-country transfer, then test KYC/DD, shipment pauses, inventory absorption, substitute customers and the period before facts are settled.
+
+## 214. Uncertainty rewards near-term delivery over FOMO promises
+
+When the tape is fearful, orders, revenue and profit visible in the next one or two quarters may command a premium over a three-to-five-year story. Components lifted by shortage or FOMO pricing can give back that premium when lead times normalize; a strong chart is only a parking signal.
+
+## 215. Cybersecurity awareness is not the same as problem solved
+
+Higher awareness can expand security budgets, firewall purchases and IPC-related themes, but “upgrade first” behavior is not proof of product efficacy. Check the actual threat, deployment, customer, follow-through, CPU/component supply, pricing, shipment and margin before calling the move durable.

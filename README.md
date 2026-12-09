@@ -2,9 +2,9 @@
 
 股癌 Gooaye / 謝孟恭的投資、產業觀察、生活判斷與表達操作系統。
 
-這是一個 Codex/Hermes-style skill，基於本機 EP1-EP720 逐字稿與公開資料蒸餾，用來在使用者明確要求「股癌視角」「主委會怎麼看」「Gooaye perspective」時，輸出灰階、產業鏈、部位、風險與生活配置式的判斷框架。
+這是一個 Codex/Hermes-style skill，基於本機 EP1-EP721 逐字稿與公開資料蒸餾，用來在使用者明確要求「股癌視角」「主委會怎麼看」「Gooaye perspective」時，輸出灰階、產業鏈、部位、風險與生活配置式的判斷框架。
 
-`whatmkreallysaid.com` 已同步到 EP711。EP712 和 EP713 使用方格子「癌粉」的公開非官方稿，EP714-EP720 使用 Gooaye Notes 公開的非官方 AI 逐字稿。EP720 新增遊戲創投的團隊／里程碑／客群檢查、資金從舊 AI 硬體轉向衛星與軟體資安、看不懂時以現金進入保守狀態、軟體估值的下檔，以及核心 ETF 簡化配置。這些公開稿都尚未逐句聽校，精確數字、人名及專有名詞引用前宜回查音檔。
+`whatmkreallysaid.com` 已同步到 EP711。EP712 和 EP713 使用方格子「癌粉」的公開非官方稿，EP714-EP721 使用 Gooaye Notes 公開的非官方 AI 逐字稿。EP721 新增 AI 趨勢與資金生存、ODM/OEM 的 Buy-and-Sell／Consignment、客戶現金與調查暫停出貨、恐慌盤的一兩季交付、資安 awareness 與 IPC 供應反轉等判斷。這些公開稿都尚未逐句聽校，精確數字、人名及專有名詞引用前宜回查音檔。
 
 ## Install
 

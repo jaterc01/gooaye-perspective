@@ -641,3 +641,16 @@ Interpretation boundary:
 - SoundOn and Apple confirm episode identity and timing; they do not verify every transcript sentence or any investment, health, family or market claim.
 - EP720's public text is useful for perspective extraction, not exact evidence. Verify sponsor wording, game and company names, English terms, figures, stock IDs, cybersecurity claims and market rumors against the audio or first-party sources.
 - Because a public full-text source was available, the local update used that text and did not download or machine-transcribe the MP3. Existing MP3 cleanup remains conditional on GitHub and Hermes verification.
+
+## Latest public-source check: 2026-12-09
+
+- [`whatmkreallysaid.com/episodes.json`](https://whatmkreallysaid.com/episodes.json) remains at 711 transcript entries and does not list EP721.
+- [SoundOn RSS](https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml) exposes 721 items. The latest item is `EP721 | 🌵`, published `2026-12-09T07:40:50Z`, GUID `840da0e7-17d5-4437-a7f4-fbd900c181a7`, duration 3066 seconds, with a new MP3 enclosure.
+- [Apple Podcasts Taiwan](https://podcasts.apple.com/tw/podcast/gooaye-%E8%82%A1%E7%99%8C/id1500839292) still renders EP720 and has `dateModified=2026-12-02T07:07:00Z`; the [Apple lookup API](https://itunes.apple.com/lookup?id=1500839292&entity=podcast) reports `trackCount=720` and a stale `releaseDate=2026-12-02T07:07:00Z`. SoundOn is therefore the current publication-count and timing anchor for EP721.
+- The public [Gooaye Notes EP721 page](https://gooaye-notes.com/ep/721?tab=tx) identifies `從半馬近況談AI供應鏈風險與資安題材` and provides 94 timestamped AI-generated paragraphs covering about 51:06. It is explicitly unofficial and warns of omissions or mishearing.
+
+Interpretation boundary:
+
+- SoundOn confirms EP721 identity and timing; Apple confirms the feed has not fully refreshed on its public page or lookup endpoint. Neither source verifies every transcript sentence or any investment, health, family or market claim.
+- EP721's public text is useful for perspective extraction, not exact evidence. Verify sponsor wording, listener and company names, English terms, figures, stock IDs, supply-chain investigation claims, cybersecurity terms and market rumors against the audio or first-party sources.
+- Because a public full-text source was available, the local update used that text and did not download or machine-transcribe the MP3. Existing MP3 cleanup remains conditional on GitHub and Hermes verification.

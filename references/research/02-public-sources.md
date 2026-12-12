@@ -567,6 +567,19 @@ Interpretation boundary:
 - EP714 identity and timing are independently supported by SoundOn and Apple. Its transcript wording is not official and should not be treated as verified evidence for exact names, figures, sponsor claims, stock IDs or market rumors.
 - Because a public full-text source was available, the local update used that text and did not download or machine-transcribe the MP3. Existing MP3 cleanup remains conditional on GitHub and Hermes verification.
 
+## Latest public-source check: 2026-12-12
+
+- [`whatmkreallysaid.com/episodes.json`](https://whatmkreallysaid.com/episodes.json) remains at 711 transcript entries and does not list EP722.
+- [SoundOn RSS](https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml) exposes 722 items. The latest item is `EP722 | 🦦`, published `2026-12-12T06:32:25Z`, GUID `8787d9d0-f781-4f17-8260-a4db2c62a89f`, duration 3093 seconds, with a new MP3 enclosure.
+- [Apple Podcasts Taiwan](https://podcasts.apple.com/tw/podcast/gooaye-%E8%82%A1%E7%99%8C/id1500839292) includes EP722 with upload date 2026-12-12. The [Apple lookup API](https://itunes.apple.com/lookup?id=1500839292&entity=podcast) still reports `trackCount=721` and `releaseDate=2026-12-09T07:40:00Z`, so SoundOn remains the current publication-count and timing anchor.
+- The public [Gooaye Notes EP722 page](https://gooaye-notes.com/ep/722?tab=tx) identifies `回檔中談AI信念、供應鏈風險與Q&A` and provides 95 timestamped AI-generated paragraphs covering about 51:33. It is explicitly unofficial and warns of omissions or mishearing.
+
+Interpretation boundary:
+
+- SoundOn and Apple confirm episode identity, timing and metadata; they do not verify every transcript sentence or any investment, health, family or market claim.
+- EP722's public text is useful for perspective extraction, not exact evidence. Verify sponsor copy, MUSE/GrokBot and N-scale names, proper nouns, English terms, figures, stock IDs, agent-security claims, supply-chain claims and market rumors against the audio or first-party sources.
+- Because a public full-text source was available, the local update used that text and did not download or machine-transcribe the MP3. MP3 cleanup remains conditional on GitHub and Hermes verification.
+
 ## Latest public-source check: 2026-11-28
 
 - [`whatmkreallysaid.com/episodes.json`](https://whatmkreallysaid.com/episodes.json) remains at 711 transcript entries and does not list EP718.

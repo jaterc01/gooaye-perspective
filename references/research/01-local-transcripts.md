@@ -1206,4 +1206,13 @@ Result:
 - The public [Gooaye Notes EP721 page](https://gooaye-notes.com/ep/721?tab=tx) supplied 94 timestamped AI-generated transcript paragraphs covering about 51:06. The existing parser synchronized them into `EP721.md`.
 - EP721 is public-source synced, so no new SoundOn MP3, `EP721.raw.txt` or `EP721.raw.json` was generated. No EP721 temporary MP3 needs cleanup; retained historical MP3s remain conditional on Hermes verification.
 - EP721 extends the skill with AI-trend survival under leverage, Buy-and-Sell versus Consignment working-capital analysis, customer and end-use investigation risk, near-term delivery preference during uncertainty, and the separation of cybersecurity awareness spending from actual problem solving and IPC supply relief.
+
+## Latest transcript refresh: 2026-12-12
+
+- The local corpus now contains continuous Markdown transcripts from EP1 through EP722. The established `whatmkreallysaid.com/episodes.json` index still ends at EP711.
+- SoundOn published `EP722 | 🦦` at `2026-12-12T06:32:25Z`; its GUID is `8787d9d0-f781-4f17-8260-a4db2c62a89f`, duration is 3093 seconds, and the RSS item includes a new MP3 enclosure.
+- The public [Gooaye Notes EP722 page](https://gooaye-notes.com/ep/722?tab=tx) supplied 95 timestamped AI-generated transcript paragraphs covering about 51:33. The existing parser synchronized them into `EP722.md`.
+- EP722 is public-source synced, so no new SoundOn MP3, `EP722.raw.txt` or `EP722.raw.json` was generated. No EP722 temporary MP3 needs cleanup.
+- EP722 extends the skill with leverage and conviction separation, minimum-viable agent permissions, Neo Cloud infrastructure transfer and buyer concentration, rack-versus-component forecast layering, and fundamentals-versus-price timing.
+- The Gooaye Notes transcript is unofficial and has not received line-by-line human audio review. Verify sponsor wording, proper nouns, agent/product names, English terms, exact figures, stock IDs, supply-chain claims and market rumors against audio or first-party sources.
 - The Gooaye Notes transcript has not received line-by-line human audio review. Residual risk remains for sponsor wording, listener and company names, English terms, exact figures, stock IDs, supply-chain investigation claims, cybersecurity terms and market rumors; replace or reconcile it if a more authoritative transcript appears.

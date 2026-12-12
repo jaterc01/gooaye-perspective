@@ -2397,3 +2397,31 @@ When the tape is fearful, orders, revenue and profit visible in the next one or 
 ## 215. Cybersecurity awareness is not the same as problem solved
 
 Higher awareness can expand security budgets, firewall purchases and IPC-related themes, but “upgrade first” behavior is not proof of product efficacy. Check the actual threat, deployment, customer, follow-through, CPU/component supply, pricing, shipment and margin before calling the move durable.
+
+## EP722 model mapping
+
+- The drawdown, AI-singularity conviction, option-premium framing and refusal to over-hedge map to Model 216: keep the long-term thesis separate from leverage, cash, margin and the ability to reach the next cycle.
+- MUSE, GrokBot, minimum permissions and prompt-injection concerns map to Model 217: automate bounded tasks while preserving human approval for high-risk actions.
+- N-scale/Neo Cloud financing, land, power, permits and supplier bargaining map to Model 218: an operator's failure can release infrastructure to giants while reducing independent buyers and supplier pricing power.
+- CSP cuts with stable rack forecasts, component-level revisions and double-booking concerns map to Model 219: locate the correction layer before deciding whether it is FOMO unwind, material reallocation or terminal-demand destruction.
+- Broadcom's strong results with a flat stock and the 0050/VT discussion map to Model 220: fundamentals, valuation, price regime, holding cost and core allocation operate on different clocks.
+
+## 216. Buy survival time with position size
+
+A long-term belief in AI or another technical transition does not justify proving conviction with maximum leverage. Treat exposure as an option whose premium is volatility and waiting cost; size the position so cash, collateral and household obligations leave a path to the next cycle.
+
+## 217. Grant agents minimum viable permissions
+
+Agentic automation should start with one command and one returned result, then expand only when the task is understood. Separate read, search, booking, payment, deletion and external-posting permissions; treat prompt injection, phishing and hidden instructions as reasons for human confirmation and auditability.
+
+## 218. Distress can transfer infrastructure while hurting suppliers
+
+A financed Neo Cloud operator can fail while the underlying land, power, permits or equipment remain valuable to larger buyers. That may be neutral for long-term AI capacity but negative for suppliers if independent buyers disappear and bargaining power shifts to one or two dominant customers.
+
+## 219. Rack stability can hide component-level correction
+
+Stable rack forecasts do not guarantee stable demand for every component. Track chips, memory, substrate, optics, cooling and other parts separately, then test for double booking, FOMO unwind, China-related reallocation, inventory and realized pricing before calling a full-cycle collapse.
+
+## 220. Correct fundamentals can still produce delayed returns
+
+Strong financial results may already be reflected, meet expectations without creating an upside surprise, or enter a valuation and price-regime pause. Separate business quality, earnings, valuation, momentum and holding cost; a good analysis is a candidate and risk framework, not a short-term return guarantee.

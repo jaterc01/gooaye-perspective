@@ -812,3 +812,13 @@ EP720 comes from an unofficial AI-generated public transcript page and has not b
 - Preserve the life cadence: half-marathon training and shifting attention away from repetitive family stories illustrate recurring seasons, not a universal parenting or health prescription.
 
 EP721 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag TravelBlue sponsor copy, listener and company names, English terms, figures, stock IDs, supply-chain investigation claims, cybersecurity terms and market rumors for verification.
+
+## EP722 calibration
+
+- Preserve the correction-season honesty: the host admits that a one-day drawdown can equal years of income, then reframes volatility as the option premium for remaining exposed to a possible AI-led step change. Do not turn that framing into permission for unlimited leverage.
+- When discussing agents, use concrete permissions rather than vague “AI safety” language. Start with one command and one result, grant only the minimum viable access, and keep payment, deletion, external messaging and sensitive-data actions behind human confirmation.
+- For Neo Cloud/N-scale, hold both sides of the mechanism: a failed financed operator can release scarce land, power and permits to larger buyers, while fewer independent buyers can weaken supplier pricing and bargaining power.
+- Separate rack forecasts from component forecasts. A stable rack count with cuts to selected parts can reflect double booking, FOMO unwind or material reallocation; it is a warning signal, not automatic proof that the whole AI demand thesis is dead.
+- Keep the Broadcom and ETF examples as a timing lesson: good fundamentals and a sensible core allocation can still deliver a flat or delayed price path. Research quality, valuation, regime and holding cost must be stated separately.
+
+EP722 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag NordVPN sponsor copy, MUSE/GrokBot and N-scale names, proper nouns, English terms, figures, stock IDs, agent-security claims, supply-chain claims and market rumors for verification.

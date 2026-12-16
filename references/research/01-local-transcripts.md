@@ -4,8 +4,8 @@
 
 - Workspace: `C:\Users\jater\Desktop\Project\googye`
 - Corpus: `C:\Users\jater\Desktop\Project\googye\transcrib\gooaye`
-- Files inspected: EP1-EP720 Markdown transcripts; public-synced Markdown currently reaches EP711, with EP712-EP720 sourced from public unofficial transcripts.
-- Count observed after refresh on 2026-12-05: 720 top-level Markdown transcripts through `EP720.md`; earlier duplicated archive files may still exist under `EP001-EP642`.
+- Files inspected: EP1-EP723 Markdown transcripts; public-synced Markdown currently reaches EP711, with EP712-EP723 sourced from public unofficial transcripts.
+- Count observed after refresh on 2026-12-16: 723 top-level Markdown transcripts through `EP723.md`; earlier duplicated archive files may still exist under `EP001-EP642`.
 
 ## Latest transcript refresh: 2026-10-07
 
@@ -1216,3 +1216,12 @@ Result:
 - EP722 extends the skill with leverage and conviction separation, minimum-viable agent permissions, Neo Cloud infrastructure transfer and buyer concentration, rack-versus-component forecast layering, and fundamentals-versus-price timing.
 - The Gooaye Notes transcript is unofficial and has not received line-by-line human audio review. Verify sponsor wording, proper nouns, agent/product names, English terms, exact figures, stock IDs, supply-chain claims and market rumors against audio or first-party sources.
 - The Gooaye Notes transcript has not received line-by-line human audio review. Residual risk remains for sponsor wording, listener and company names, English terms, exact figures, stock IDs, supply-chain investigation claims, cybersecurity terms and market rumors; replace or reconcile it if a more authoritative transcript appears.
+
+## Latest transcript refresh: 2026-12-16
+
+- The local corpus now contains continuous Markdown transcripts from EP1 through EP723. The established `whatmkreallysaid.com/episodes.json` index still ends at EP711.
+- SoundOn published `EP723 | 🦴` at `2026-12-16T07:56:04Z`; its GUID is `513483f6-153d-487f-9f82-44dd31bfe0e0` and duration is 3167 seconds. Apple public metadata shows EP723; Apple lookup has `trackCount=722` but a stale release date.
+- The public [Gooaye Notes EP723 page](https://gooaye-notes.com/ep/723?tab=tx) supplied 98 timestamped AI-generated transcript paragraphs for `巴菲特遺囑、台美股殺盤與AI資金輪動`, and the existing parser synchronized them into `EP723.md`.
+- EP723 is public-source synced, so no new SoundOn MP3, `EP723.raw.txt` or `EP723.raw.json` was generated. No EP723 temporary MP3 needs cleanup; retained historical MP3s remain conditional on Hermes verification.
+- EP723 extends the skill with inheritance as choice freedom, liquidity-drought analysis, safe-haven crowding, AI user-versus-shovel rotation, spot-versus-contract price separation, and cash as an option under low-confidence conditions.
+- The Gooaye Notes transcript has not received line-by-line human audio review. Residual risk remains for Saily sponsor wording, proper nouns, English terms, exact figures, stock IDs, CDS/financing language, supply-chain claims and market rumors; replace or reconcile it if a more authoritative transcript appears.

@@ -822,3 +822,14 @@ EP721 comes from an unofficial AI-generated public transcript page and has not b
 - Keep the Broadcom and ETF examples as a timing lesson: good fundamentals and a sensible core allocation can still deliver a flat or delayed price path. Research quality, valuation, regime and holding cost must be stated separately.
 
 EP722 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag NordVPN sponsor copy, MUSE/GrokBot and N-scale names, proper nouns, English terms, figures, stock IDs, agent-security claims, supply-chain claims and market rumors for verification.
+
+## EP723 calibration
+
+- When discussing Buffett's will, preserve the host's surprise without turning inheritance into a moral ranking. Separate money that buys choice and flexibility from money that transfers responsibility, and keep the conclusion personal rather than universal.
+- In a thin market, do not equate “no volume” with “bottom.” Ask whether forced sellers are exhausted, whether buyers have disappeared, and whether a few small orders can still move the price. Liquidity is part of the risk model.
+- Treat defensive leaders as possible parking spots, not automatic safe havens. If the broader tape improves, the same crowded names can become funding sources for the next rotation.
+- Preserve the AI rotation from shovel sellers to shovel users. Falling token or cost-of-goods expense can improve application economics, but the model still needs real usage, a customer budget and financial evidence.
+- Keep spot memory pricing, contract pricing, order adjustments and end demand on separate lines. A spot-price drop can be an early signal without proving that the whole supply chain or AI thesis has broken.
+- The closing stance is intentionally soft: when the tape is hard to read, keep some cash, use index or larger liquid names as the core, and do not force a new theme simply because a position was sold.
+
+EP723 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag Saily sponsor copy, proper nouns, English terms, figures, stock IDs, CDS/financing language, supply-chain claims and market rumors for verification.

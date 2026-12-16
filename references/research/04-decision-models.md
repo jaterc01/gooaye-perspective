@@ -2425,3 +2425,36 @@ Stable rack forecasts do not guarantee stable demand for every component. Track 
 ## 220. Correct fundamentals can still produce delayed returns
 
 Strong financial results may already be reflected, meet expectations without creating an upside surprise, or enter a valuation and price-regime pause. Separate business quality, earnings, valuation, momentum and holding cost; a good analysis is a candidate and risk framework, not a short-term return guarantee.
+
+## EP723 model mapping
+
+- Buffett's will, family assets and choice freedom map to Model 221: inheritance should be evaluated as money, responsibility, flexibility and family fairness rather than only as a maximum transfer.
+- A no-volume break, thin bids and a few small sellers moving small caps map to Model 222: distinguish seller exhaustion from buyer drought before calling a bottom.
+- Security, telecom and other defensive leaders attracting fearful money map to Model 223: relative strength can be a crowded parking trade that becomes a funding source when the tape improves.
+- AI rotation from shovel makers to shovel users, open models and lower token/COGS map to Model 224: test whether usage and cost improvements become real application-layer revenue and margin.
+- NAND spot weakness with steadier contract prices and still-large orders map to Model 225: separate spot, contract, order, shipment and end-demand evidence.
+- Holding cash before a holiday when no clean replacement exists maps to Model 226: cash buys time and reduces forced action when confidence and liquidity are both low.
+
+## 221. Inheritance is a choice-freedom and responsibility test
+
+Evaluate a bequest on more than the amount transferred. Ask whether it preserves the next generation's agency, gives them a fair runway, creates incentives to build a life, and matches the family's actual values. A personal preference for giving more or less is not a universal rule.
+
+## 222. No-volume selling can still be a liquidity event
+
+A falling price with low volume may mean forced sellers are exhausted, but it may also mean bids have disappeared. Check order-book depth, turnover, position concentration, market-maker participation and whether a few small orders can move the price before treating the move as a bottom or a bargain.
+
+## 223. Defensive leadership can be a crowded parking trade
+
+When investors hide in security, telecom or other stable-looking names because the rest of the market is weak, relative strength may reflect capital parking rather than superior fundamentals. If risk appetite returns, those same names can fund the rotation; separate business quality from temporary crowding.
+
+## 224. AI value can rotate from shovel makers to shovel users
+
+Once infrastructure is widely owned and AI costs fall, the next value pool may be businesses that use models to improve a real workflow. Test customer usage, pricing, retention, token or compute cost, gross margin and cash conversion; “uses AI” alone is not production value.
+
+## 225. Spot, contract and order data are different clocks
+
+Spot memory or component prices can weaken before contract prices, shipments or end demand change. Track each layer separately—spot, contract, orders, inventory, delivery and customer usage—then decide whether the move is normalization, mix change or real demand destruction.
+
+## 226. Cash is an option when the tape offers no clean replacement
+
+After selling a broken setup, do not force a new theme simply to restore a target exposure. A cash buffer, index core or larger liquid position can preserve optionality while the tape is unclear; increase risk only when market feedback confirms that the new position is working.

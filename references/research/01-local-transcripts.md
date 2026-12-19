@@ -4,7 +4,7 @@
 
 - Workspace: `C:\Users\jater\Desktop\Project\googye`
 - Corpus: `C:\Users\jater\Desktop\Project\googye\transcrib\gooaye`
-- Files inspected: EP1-EP723 Markdown transcripts; public-synced Markdown currently reaches EP711, with EP712-EP723 sourced from public unofficial transcripts.
+- Files inspected: EP1-EP724 Markdown transcripts; public-synced Markdown currently reaches EP711, with EP712-EP724 sourced from public unofficial transcripts.
 - Count observed after refresh on 2026-12-16: 723 top-level Markdown transcripts through `EP723.md`; earlier duplicated archive files may still exist under `EP001-EP642`.
 
 ## Latest transcript refresh: 2026-10-07
@@ -1225,3 +1225,12 @@ Result:
 - EP723 is public-source synced, so no new SoundOn MP3, `EP723.raw.txt` or `EP723.raw.json` was generated. No EP723 temporary MP3 needs cleanup; retained historical MP3s remain conditional on Hermes verification.
 - EP723 extends the skill with inheritance as choice freedom, liquidity-drought analysis, safe-haven crowding, AI user-versus-shovel rotation, spot-versus-contract price separation, and cash as an option under low-confidence conditions.
 - The Gooaye Notes transcript has not received line-by-line human audio review. Residual risk remains for Saily sponsor wording, proper nouns, English terms, exact figures, stock IDs, CDS/financing language, supply-chain claims and market rumors; replace or reconcile it if a more authoritative transcript appears.
+
+## Latest transcript refresh: 2026-12-19
+
+- The local corpus now contains continuous Markdown transcripts from EP1 through EP724. The established `whatmkreallysaid.com/episodes.json` index still ends at EP711.
+- SoundOn published `EP724 | 🌧️` at `2026-12-19T06:43:36Z`; its GUID is `4c0e562f-4f8b-4e2b-8e19-6f77f53a613d` and the enclosure is 3203 seconds. Apple Podcasts public metadata and lookup also report EP724 / 724 tracks.
+- The public Gooaye Notes page [`EP724`](https://gooaye-notes.com/ep/724?tab=tx) supplied 98 timestamped AI-generated transcript paragraphs for `年終盤點行情，談出口管制、資安與AI應用`, covering about 53:23. The existing parser synchronized them into `EP724.md`.
+- EP724 is public-source synced, so no new SoundOn MP3, `EP724.raw.txt` or `EP724.raw.json` was generated. No EP724 temporary MP3 needs cleanup.
+- EP724 adds the practical rules to separate theme-rotation opportunity from chase risk, export-control rules from downstream diversion and cash-flow impact, social engineering from endpoint/PQC upgrade, AI shovel sellers from shovel users, and demos from durable delivery.
+- The Gooaye Notes transcript has not received line-by-line human audio review. Residual risk remains for sponsor wording, proper nouns, English terms, exact figures, stock IDs, export-control claims, cybersecurity incidents, family passages and market rumors; replace or reconcile it if a more authoritative transcript appears.

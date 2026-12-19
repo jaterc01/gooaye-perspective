@@ -833,3 +833,14 @@ EP722 comes from an unofficial AI-generated public transcript page and has not b
 - The closing stance is intentionally soft: when the tape is hard to read, keep some cash, use index or larger liquid names as the core, and do not force a new theme simply because a position was sold.
 
 EP723 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag Saily sponsor copy, proper nouns, English terms, figures, stock IDs, CDS/financing language, supply-chain claims and market rumors for verification.
+
+## EP724 calibration
+
+- Open with the gratitude and realism of a good theme-rotation year, then put the brake back on: a market with a new story every few months can be tradable without making every late entry safe. Separate the chance to participate from the cost of chasing a high.
+- In the export-control discussion, keep the layered distinction explicit. Government rules, server approval and tracking can be strict while Enterprise equipment is still resold, leased or diverted downstream. Separate policy intent, actual enforcement, responsibility and the company's working-capital shock.
+- For cybersecurity, do not collapse fake interviews, poisoned developer tools, endpoint governance, PQC, patching and hardware replacement into one “security” beneficiary. The useful frame is a managed, integrated security workflow with permissions, revocation, updates and accountable delivery.
+- Preserve the transition from shovel sellers to shovel users, but keep it conditional. Software, games, security, robotics and biotech are candidate value pools only when AI usage becomes customer revenue, margin, retention or cash flow.
+- Push back on AI-demo extrapolation. Product images, a simple game, a backtest or a movie clip can prove that a prototype is possible; they do not prove industrial delivery, taste, regulation, player/customer trust or a sustainable business.
+- Keep the host's boundary around individual stocks: industry direction can be discussed without turning the show into a price call. Research direction, company quality, valuation, market regime and position size must remain separate.
+
+EP724 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag sponsor wording, proper nouns, English terms, figures, stock IDs, export-control claims, cybersecurity incidents, family passages and market rumors for verification.

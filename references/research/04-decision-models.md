@@ -2458,3 +2458,36 @@ Spot memory or component prices can weaken before contract prices, shipments or 
 ## 226. Cash is an option when the tape offers no clean replacement
 
 After selling a broken setup, do not force a new theme simply to restore a target exposure. A cash buffer, index core or larger liquid position can preserve optionality while the tape is unclear; increase risk only when market feedback confirms that the new position is working.
+
+## EP724 model mapping
+
+- A year of fast theme rotation, with power components, passive components, satellites and satellite compute taking turns, maps to Model 227: a tradable tape still punishes late chasing and can turn into mutual damage when no new theme takes over.
+- Lüt​​nick's hearing, server export controls, Enterprise resale and black-market pricing map to Model 228: separate policy rules, downstream diversion, responsibility, rental/tracking controls and working-capital impact.
+- OnePassword/fake interviews, poisoned developer tools, endpoint governance, PQC and network-equipment refresh map to Model 229: separate social engineering, employee processes, software patching, hardware replacement and integrated security delivery.
+- The rotation from selling shovels to using AI for value creation, including software, games, security, robotics and biotech candidates, maps to Model 230: wait for customer revenue, margin, retention and cash conversion before calling a new leader.
+- AI product images, simple games, movie-generation and backtesting optimism map to Model 231: distinguish demo and prototype from industry delivery, regulation, taste, trust and accountability.
+- The host's preference to discuss industry direction rather than individual-stock calls maps to Model 232: keep research direction, company quality, valuation, price regime and position size in separate accounts.
+
+## 227. A good rotation year still punishes late chasing
+
+When themes keep appearing and each correction is followed by another leader, the tape can be excellent for trading without making every entry safe. Confirm demand, price behavior and follow-through, then size exposure for the possibility that the next correction arrives before a replacement theme is ready.
+
+## 228. Export controls, diversion and cash flow are separate risks
+
+Strict export rules do not eliminate downstream resale, leasing or third-country diversion. Analyze the written rule, end-use checks, tracking, responsibility and enforcement separately; even an ultimately innocent supplier can suffer an investigation, shipment pause and working-capital shock.
+
+## 229. Cybersecurity value is endpoint-to-workflow delivery
+
+Social engineering, poisoned developer tools, old hardware, patching, PQC and network refresh solve different layers of the attack surface. The durable product is not a magic appliance but a governed workflow with managed endpoints, permissions, revocation, updates, incident response and accountable delivery.
+
+## 230. AI users need revenue proof
+
+Moving from selling compute or components to using AI in software, games, security, robotics or biotech can open a new value pool, but “uses AI” is only a candidate thesis. Track customer adoption, pricing, retention, token or labor savings, gross margin, regulation and cash flow before treating the theme as a durable leader.
+
+## 231. A demo is not industrial delivery
+
+AI-generated product images, a simple game, a backtest or a film clip proves that a prototype is possible, not that a team can deliver quality at scale. Check domain expertise, taste, safety, regulation, player/customer trust, maintenance and who bears the cost when the output fails.
+
+## 232. Industry direction and stock conclusions are different accounts
+
+A correct industry direction can produce gains across multiple companies, but it does not make every company good or every price attractive. Build the candidate pool from the trend, then separately verify product mix, management, financials, valuation, market regime and position size; never turn perspective into an automatic price call.

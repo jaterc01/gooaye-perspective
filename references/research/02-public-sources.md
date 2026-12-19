@@ -567,6 +567,19 @@ Interpretation boundary:
 - EP714 identity and timing are independently supported by SoundOn and Apple. Its transcript wording is not official and should not be treated as verified evidence for exact names, figures, sponsor claims, stock IDs or market rumors.
 - Because a public full-text source was available, the local update used that text and did not download or machine-transcribe the MP3. Existing MP3 cleanup remains conditional on GitHub and Hermes verification.
 
+## Latest public-source check: 2026-12-19
+
+- [`whatmkreallysaid.com/episodes.json`](https://whatmkreallysaid.com/episodes.json) remains at 711 transcript entries and does not list EP724.
+- [SoundOn RSS](https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml) exposes 724 items. The latest item is `EP724 | 🌧️`, published `2026-12-19T06:43:36Z`, GUID `4c0e562f-4f8b-4e2b-8e19-6f77f53a613d`, duration 3203 seconds, with a new MP3 enclosure.
+- [Apple Podcasts Taiwan](https://podcasts.apple.com/tw/podcast/gooaye-%E8%82%A1%E7%99%8C/id1500839292) shows `EP724 | 🌧️`, upload date 2026-12-19, and `dateModified=2026-12-19T06:43:00Z`. The [Apple lookup API](https://itunes.apple.com/lookup?id=1500839292&entity=podcast) reports `trackCount=724` and the same release date.
+- The public [Gooaye Notes EP724 page](https://gooaye-notes.com/ep/724?tab=tx) identifies `年終盤點行情，談出口管制、資安與AI應用` and provides 98 timestamped AI-generated paragraphs covering about 53:23. It is explicitly unofficial and warns of omissions or mishearing.
+
+Interpretation boundary:
+
+- SoundOn and Apple confirm episode identity, timing and metadata; they do not verify every transcript sentence or any investment, health, family or market claim.
+- EP724's public text is useful for perspective extraction, not exact evidence. Verify sponsor copy, proper nouns, English terms, figures, stock IDs, export-control claims, cybersecurity incidents and market rumors against the audio or first-party sources.
+- Because a public full-text source was available, the local update used that text and did not download or machine-transcribe the MP3. No new EP724 MP3 needs cleanup; retained historical MP3 cleanup remains conditional on Hermes verification.
+
 ## Latest public-source check: 2026-12-16
 
 - [`whatmkreallysaid.com/episodes.json`](https://whatmkreallysaid.com/episodes.json) remains at 711 transcript entries and does not list EP723.

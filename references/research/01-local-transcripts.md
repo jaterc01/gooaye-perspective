@@ -4,8 +4,8 @@
 
 - Workspace: `C:\Users\jater\Desktop\Project\googye`
 - Corpus: `C:\Users\jater\Desktop\Project\googye\transcrib\gooaye`
-- Files inspected: EP1-EP724 Markdown transcripts; public-synced Markdown currently reaches EP711, with EP712-EP724 sourced from public unofficial transcripts.
-- Count observed after refresh on 2026-12-16: 723 top-level Markdown transcripts through `EP723.md`; earlier duplicated archive files may still exist under `EP001-EP642`.
+- Files inspected: EP1-EP726 Markdown transcripts; public-synced Markdown currently reaches EP711, with EP712-EP726 sourced from public unofficial transcripts.
+- Count observed after refresh on 2026-12-26: 726 top-level Markdown transcripts through `EP726.md`; earlier duplicated archive files may still exist under `EP001-EP642`.
 
 ## Latest transcript refresh: 2026-10-07
 
@@ -1234,3 +1234,12 @@ Result:
 - EP724 is public-source synced, so no new SoundOn MP3, `EP724.raw.txt` or `EP724.raw.json` was generated. No EP724 temporary MP3 needs cleanup.
 - EP724 adds the practical rules to separate theme-rotation opportunity from chase risk, export-control rules from downstream diversion and cash-flow impact, social engineering from endpoint/PQC upgrade, AI shovel sellers from shovel users, and demos from durable delivery.
 - The Gooaye Notes transcript has not received line-by-line human audio review. Residual risk remains for sponsor wording, proper nouns, English terms, exact figures, stock IDs, export-control claims, cybersecurity incidents, family passages and market rumors; replace or reconcile it if a more authoritative transcript appears.
+
+## Latest transcript refresh: 2026-12-26
+
+- The local corpus now contains continuous Markdown transcripts from EP1 through EP726. The established `whatmkreallysaid.com/episodes.json` index still ends at EP711, with EP712-EP726 sourced from public unofficial pages.
+- EP725 `🍰` was published by SoundOn at `2026-12-23T07:30:40Z`, GUID `819a663c-e784-4af7-9bcb-0f4d80cc5a6b`, with a 3041-second enclosure. Its [Gooaye Notes page](https://gooaye-notes.com/ep/725?tab=tx) supplied 95 timestamped AI-generated paragraphs for `AI權力、資安網通行情與AI工具護城河` and was synchronized into `EP725.md`.
+- EP726 `🎄` was published by SoundOn at `2026-12-26T08:00:00Z`, GUID `75cd35b2-8a0b-4079-976e-62282d0c8336`, with a 2998-second enclosure. Its [Gooaye Notes page](https://gooaye-notes.com/ep/726?tab=tx) supplied 93 timestamped AI-generated paragraphs for `美中半導體管制、機器人題材與Q&A` and was synchronized into `EP726.md`.
+- EP725 and EP726 were public-source synced, so no new SoundOn MP3, raw TXT or raw JSON was generated. No new temporary MP3 needs cleanup.
+- EP725 extends the skill with company-risk versus system-beta separation, security-demand transmission versus theme crowding, known-domain model testing and the hardcore-user bias. EP726 extends it with installed-base controls, retaliation and substitution time lags, robot production verification and geopolitical position sizing.
+- Both Gooaye Notes transcripts are unofficial and have not received line-by-line human audio review. Residual risk remains for sponsor wording, proper nouns, English terms, exact figures, stock IDs, export-control claims, robot forecasts and market rumors; replace or reconcile them if a more authoritative transcript appears.

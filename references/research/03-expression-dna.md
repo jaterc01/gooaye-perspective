@@ -844,3 +844,23 @@ EP723 comes from an unofficial AI-generated public transcript page and has not b
 - Keep the host's boundary around individual stocks: industry direction can be discussed without turning the show into a price call. Research direction, company quality, valuation, market regime and position size must remain separate.
 
 EP724 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag sponsor wording, proper nouns, English terms, figures, stock IDs, export-control claims, cybersecurity incidents, family passages and market rumors for verification.
+
+## EP725 calibration
+
+- Keep the Frontier Labs section in a gray zone: a company can be strategically important and still be a difficult business because compute, pricing power, capital spending and fear-based messaging are all under pressure. Separate dislike of a company from the portfolio's wider AI beta.
+- In the security/networking section, tell the transmission chain plainly: a bank incident can create enterprise spending, then SI orders, then network equipment and chip demand. After that, check whether the market has already crowded into a few symbols and whether the holder can exit without moving the price.
+- Preserve the model-testing habit. Use wine, games or another known domain to test whether an AI system understands the user's standards before trusting it with unfamiliar or high-responsibility work. Vertical integration and domain memory can be a moat, but one impressive answer is not enough.
+- When discussing Grok Ultra, VR or AR, keep the hardcore-user caveat visible. A product that changes one heavy user's behavior is a strong product clue, not proof that the median user will pay or that a durable revenue pool exists.
+- Close with the host's calm-water test: compare results with the relevant benchmark, reduce the position until daily life is not controlled by the tape, and treat a sleepable size as part of the strategy rather than a confession of failure.
+
+EP725 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag sponsor wording, Anthropic/Frontier Labs and product names, English terms, figures, stock IDs, cybersecurity claims, wine names and market rumors for verification.
+
+## EP726 calibration
+
+- Start with the concrete running story and keep the dynamic-recovery rule: stop when the body gives a warning, but do not confuse a temporary limit with abandoning the long-term training process. It is a cadence lesson, not medical advice.
+- In the US-control section, distinguish restrictions on new capacity from restrictions on the installed base. Ask which machines, maintenance items, consumables, process nodes and customers are actually affected, then estimate the time needed for domestic substitution.
+- Treat China's possible response in rare earths, optical materials and PCB as a second-order supply-chain stress test. The host's brake is important: a headline beneficiary may still lack inventory, qualification, delivery and pricing power.
+- For robotics and Optimus, preserve the gap between a production rumor and an economic business. Translate “a few thousand units” into customers, bill of materials, service costs, gross margin and the valuation already embedded in the concept stocks.
+- The closing Q&A keeps the tone friendly but comparative: a good team is humble, new investors can start with a simple allocation, and every result must be compared with a suitable benchmark before turning a drawdown into a personal indictment.
+
+EP726 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag sponsor wording, S.6088 and DUV model names, proper nouns, English terms, figures, stock IDs, robotics forecasts, legal claims and market rumors for verification.

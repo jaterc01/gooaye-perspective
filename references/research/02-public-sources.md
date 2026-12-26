@@ -693,3 +693,16 @@ Interpretation boundary:
 - SoundOn confirms EP721 identity and timing; Apple confirms the feed has not fully refreshed on its public page or lookup endpoint. Neither source verifies every transcript sentence or any investment, health, family or market claim.
 - EP721's public text is useful for perspective extraction, not exact evidence. Verify sponsor wording, listener and company names, English terms, figures, stock IDs, supply-chain investigation claims, cybersecurity terms and market rumors against the audio or first-party sources.
 - Because a public full-text source was available, the local update used that text and did not download or machine-transcribe the MP3. Existing MP3 cleanup remains conditional on GitHub and Hermes verification.
+
+## Latest public-source check: 2026-12-26
+
+- [`whatmkreallysaid.com/episodes.json`](https://whatmkreallysaid.com/episodes.json) remains at 711 transcript entries and does not list EP725 or EP726.
+- [SoundOn RSS](https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml) exposes 726 items. `EP725 | 🍰` was published `2026-12-23T07:30:40Z`, GUID `819a663c-e784-4af7-9bcb-0f4d80cc5a6b`, duration 3041 seconds; `EP726 | 🎄` was published `2026-12-26T08:00:00Z`, GUID `75cd35b2-8a0b-4079-976e-62282d0c8336`, duration 2998 seconds, with a new MP3 enclosure.
+- [Apple Podcasts Taiwan](https://podcasts.apple.com/tw/podcast/gooaye-%E8%82%A1%E7%99%8C/id1500839292) publicly renders EP726. The [Apple lookup API](https://itunes.apple.com/lookup?id=1500839292&entity=podcast) still reports `trackCount=725` and the older `2026-12-19T06:43:00Z` release date, so SoundOn remains the newest timing anchor.
+- The public [Gooaye Notes EP725 page](https://gooaye-notes.com/ep/725?tab=tx) supplied 95 timestamped AI-generated paragraphs for `AI權力、資安網通行情與AI工具護城河`; [EP726](https://gooaye-notes.com/ep/726?tab=tx) supplied 93 paragraphs for `美中半導體管制、機器人題材與Q&A`. Both pages are explicitly unofficial and warn of omissions or mishearing.
+
+Interpretation boundary:
+
+- SoundOn and Apple confirm episode identity, timing and metadata; they do not verify every transcript sentence or any investment, health, family or market claim.
+- EP725 and EP726's public text is useful for perspective extraction, not exact evidence. Verify sponsor wording, proper nouns, English terms, figures, stock IDs, export-control claims, robot forecasts and market rumors against the audio or first-party sources.
+- Because public full text was available, the local update did not download or machine-transcribe either MP3. Existing MP3 cleanup remains conditional on GitHub and Hermes verification.

@@ -2491,3 +2491,59 @@ AI-generated product images, a simple game, a backtest or a film clip proves tha
 ## 232. Industry direction and stock conclusions are different accounts
 
 A correct industry direction can produce gains across multiple companies, but it does not make every company good or every price attractive. Build the candidate pool from the trend, then separately verify product mix, management, financials, valuation, market regime and position size; never turn perspective into an automatic price call.
+
+## EP725 model mapping
+
+- Anthropic/Frontier Labs' compute dependence, margin pressure, constant capex and broad AI exposure map to Model 233: separate single-company quality from system-wide beta and concentration risk.
+- Security incidents flowing through SI, networking equipment and chips, while money crowds into a few symbols, map to Model 234: verify real orders and margin, then price in liquidity and exit cost.
+- Testing Grok in wine, games, regulation and investing before unknown domains, plus vertical domain integration, map to Model 235: prove model capability with known samples before granting high-responsibility work.
+- Grok Ultra, VR/AR and the host's heavy-user experience map to Model 236: personal product transformation is a demand clue, not mass-market adoption proof.
+- Lowering a full position until the investor can sleep, work and compare against the benchmark maps to Model 237: a calm position is an operating control, not a defeat.
+
+## 233. Frontier Labs are system beta as well as companies
+
+When a model company depends on external compute, pricing and capital spending to stay ahead, company quality and the market's AI beta become linked. Analyze compute access, gross margin, capex, substitute models and portfolio exposure separately; disliking a company does not make its failure harmless to the rest of the portfolio.
+
+## 234. Security-demand transmission does not make a crowded theme safe
+
+An incident can move budget from the enterprise to an SI, then to equipment and chips, but a weak tape can also concentrate money in a few symbols. Confirm orders, inventory and margin before treating the move as durable, then check float, concentration and the cost of exiting a large position.
+
+## 235. Test AI in a known domain before high-responsibility work
+
+Wine, games or investing can provide a user's own sample set for testing whether a model understands the desired standard. Passing that test still does not authorize payments, legal decisions, store openings or external promises; expand permissions one verifiable workflow at a time. Domain memory and integration can be a moat, but one good answer is not durable validation.
+
+## 236. A hardcore user's delight is not mass demand
+
+A heavy user who feels that Grok, VR or AR changes daily life provides a strong product signal, not proof of broad willingness to pay. Test median-user frequency, switching cost, retention, price sensitivity and enterprise budget before translating personal intensity into a market-size or revenue claim.
+
+## 237. The calm-water position is a risk-control metric
+
+If a holding controls sleep, family interactions and work, reduce the size until the investor can continue making decisions without compulsive checking. Compare performance with the relevant benchmark, then treat the sleepable position as part of the strategy rather than a surrender to fear.
+
+## EP726 model mapping
+
+- Moving from new-chip restrictions to DUV maintenance and consumables, while distinguishing wet DUV from mature-node dry DUV, maps to Model 238: separate installed-base capacity, maintenance, process capability and substitution time.
+- China retaliation through rare earths, optical materials and PCB maps to Model 239: separate bottleneck ownership, qualification, inventory, delivery and pricing before naming a beneficiary.
+- Optimus production news and robot concept-stock reactions map to Model 240: translate prototypes and rumors into units, customers, bill of materials, service costs, margin and valuation.
+- Trade-war uncertainty and the advice not to use leverage or fill the position map to Model 241: buy survival time while rules, retaliation and supply-chain effects are still unresolved.
+- A quant firm's humility, beginner allocation and benchmark comparison map to Model 242: combine ability-building, relative performance and position design into a repeatable process.
+
+## 238. Installed-base controls are different from new-equipment controls
+
+An export rule that reaches repairs, consumables and installed machines affects uptime, yield, replacement cycles and ramp timing rather than only future purchases. Separate wet DUV advanced-process use from dry DUV mature-process use; do not compress every restriction into “the whole Chinese semiconductor industry is shut down.”
+
+## 239. Retaliation needs a bottleneck and a clock
+
+Rare earths, optical materials, PCBs and other upstream goods may be powerful retaliation tools, but a theme that rallies first is not the same as a qualified replacement supplier shipping product. Track inventories, alternative sources, qualification, lead time, price and who absorbs the cost; short shock and long substitution are different theses.
+
+## 240. Robotics headlines must pass production and margin checks
+
+An announced production ramp, prototype video or concept-stock move proves that expectations are being traded. Continue through actual units, customers, bill of materials, service burden, gross margin and valuation; if delivery lags the narrative, the valuation gap can widen before the technology is disproven.
+
+## 241. During geopolitical shocks, buy time before optionality
+
+When rules, retaliation and supply-chain effects are not settled, leverage and full positions convert every headline into forced action. Reduce leverage, keep cash and limit single-theme exposure until maintenance, orders, prices and customer behavior provide evidence; this is survival control, not an automatic bearish call.
+
+## 242. Learning, benchmarking and allocation belong in one loop
+
+Beginners do not need a perfect allocation on day one, but they do need a benchmark, a time horizon and a way to compare long-term, tactical, ETF and cash decisions. Humility is a process: check assumptions, admit uncertainty and preserve room for the next decision instead of turning one drawdown into a verdict on personal ability.

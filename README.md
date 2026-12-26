@@ -2,9 +2,18 @@
 
 股癌 Gooaye / 謝孟恭的投資、產業觀察、生活判斷與表達操作系統。
 
-這是一個 Codex/Hermes-style skill，基於本機 EP1-EP724 逐字稿與公開資料蒸餾，用來在使用者明確要求「股癌視角」「主委會怎麼看」「Gooaye perspective」時，輸出灰階、產業鏈、部位、風險與生活配置式的判斷框架。
+這是一個 Codex/Hermes-style skill，基於本機 EP1-EP726 逐字稿與公開資料蒸餾，用來在使用者明確要求「股癌視角」「主委會怎麼看」「Gooaye perspective」時，輸出灰階、產業鏈、部位、風險與生活配置式的判斷框架。
 
-`whatmkreallysaid.com` 已同步到 EP711。EP712 和 EP713 使用方格子「癌粉」的公開非官方稿，EP714-EP724 使用 Gooaye Notes 公開的非官方 AI 逐字稿。EP724 新增題材接力與追高風險、出口管制與 Enterprise 轉手、社交工程與端點資安、用鏟子轉向用產值，以及 AI demo 與產業交付的區分。這些公開稿都尚未逐句聽校，精確數字、人名及專有名詞引用前宜回查音檔。
+`whatmkreallysaid.com` 已同步到 EP711。EP712 和 EP713 使用方格子「癌粉」的公開非官方稿，EP714-EP726 使用 Gooaye Notes 公開的非官方 AI 逐字稿。EP725 新增 Frontier Labs 與 AI 權力集中、資安網通需求傳導、模型能力測試與垂直整合；EP726 新增存量設備管制、供應鏈反制、機器人量產驗證與地緣政治下的部位控制。這些公開稿都尚未逐句聽校，精確數字、人名及專有名詞引用前宜回查音檔。
+
+## Latest transcript refresh: 2026-12-26
+
+- SoundOn RSS reached EP726 `🎄`, published `2026-12-26T08:00:00Z`, GUID `75cd35b2-8a0b-4079-976e-62282d0c8336`, duration 2998 seconds. EP725 was published `2026-12-23T07:30:40Z`, GUID `819a663c-e784-4af7-9bcb-0f4d80cc5a6b`, duration 3041 seconds. Apple public metadata renders EP726, while the lookup API still reports `trackCount=725` and the older 2026-12-19 release date.
+- The public [Gooaye Notes EP725 page](https://gooaye-notes.com/ep/725?tab=tx) supplied 95 timestamped AI-generated paragraphs covering about 50:41, and [EP726](https://gooaye-notes.com/ep/726?tab=tx) supplied 93 paragraphs covering about 50 minutes. The parser synchronized both into `EP725.md` and `EP726.md`.
+- No EP725 or EP726 MP3, raw TXT or raw JSON was downloaded or generated because public full text was available.
+- EP725 adds rules for separating Frontier Labs company risk from system-wide AI beta, security-demand transmission from crowded-theme exit risk, model capability from domain workflow moat, and a hardcore user's product experience from broad-market demand.
+- EP726 adds rules for separating installed-base equipment controls from new-equipment restrictions, retaliation headlines from realized supply-chain revenue, robot prototypes from production economics, and geopolitical uncertainty from position sizing.
+- Both transcripts are unofficial and have not received line-by-line audio review. Verify sponsor copy, proper nouns, English terms, figures, stock IDs, export-control claims, robotics forecasts and market rumors against the audio or first-party sources.
 
 ## Latest transcript refresh: 2026-12-19
 

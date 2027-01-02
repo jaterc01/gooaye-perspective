@@ -711,7 +711,7 @@ Interpretation boundary:
 
 - [`whatmkreallysaid.com/episodes.json`](https://whatmkreallysaid.com/episodes.json) remains at 711 transcript entries and does not list EP727 or EP728.
 - [SoundOn RSS](https://feeds.soundon.fm/podcasts/954689a5-3096-43a4-a80b-7810b219cef3.xml) exposes 728 items. `EP727 | 🏈` was published `2026-12-30T08:06:13Z`, GUID `2b2a1583-1f43-4d9b-8235-1c297be21ea6`, duration 3062 seconds; `EP728 | 🎆` was published `2027-01-02T07:59:24Z`, GUID `3aed1fb0-41c1-4ef9-97c3-36bf501f3259`, duration 3004 seconds, with a new MP3 enclosure.
-- [Apple Podcasts Taiwan](https://podcasts.apple.com/tw/podcast/gooaye-%E8%82%A1%E7%99%8C/id1500839292) public metadata and the [Apple lookup API](https://itunes.apple.com/lookup?id=1500839292&entity=podcast) are behind the RSS: lookup currently reports `trackCount=727` and the EP727 release date. SoundOn is therefore the current publication-count and timing anchor for EP728.
+- [Apple Podcasts Taiwan](https://podcasts.apple.com/tw/podcast/gooaye-%E8%82%A1%E7%99%8C/id1500839292) publicly renders EP728 and 728 episodes. The [Apple lookup API](https://itunes.apple.com/lookup?id=1500839292&entity=podcast) is behind and currently reports `trackCount=727` with the EP727 release date; SoundOn remains the precise publication-time anchor for EP728.
 - The public [Gooaye Notes EP727 page](https://gooaye-notes.com/ep/727?tab=tx) supplied 94 timestamped AI-generated paragraphs for `西班牙放假反思生活，並談AI修正與EDA、RFID`; [EP728](https://gooaye-notes.com/ep/728?tab=tx) supplied 92 paragraphs for `主委聊 AI 本地化、投資瓶頸與人味價值`. Both pages are explicitly unofficial and warn of omissions or mishearing.
 
 Interpretation boundary:

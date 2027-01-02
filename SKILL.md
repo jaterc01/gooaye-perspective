@@ -2750,7 +2750,7 @@ EP724 不是官方逐字稿，來源頁明確標示 AI 自動產生、可能有�
 本段覆蓋上方舊版來源範圍描述：本機 corpus 已到 EP728；`whatmkreallysaid.com` 公開逐字稿索引仍只到 EP711，EP712-EP728 使用公開非官方全文來源，其中 EP727、EP728 來自 Gooaye Notes 公開的 AI 自動整理稿。
 
 - EP727 `🏈`：SoundOn RSS 項目發布於 `2026-12-30T08:06:13Z`，GUID `2b2a1583-1f43-4d9b-8235-1c297be21ea6`，音檔長度 3062 秒。內容涵蓋西班牙度假、AI 修正潮、EDA、RFID、槓桿與生活取捨。
-- EP728 `🎆`：SoundOn RSS 最新項目發布於 `2027-01-02T07:59:24Z`，GUID `3aed1fb0-41c1-4ef9-97c3-36bf501f3259`，音檔長度 3004 秒。Apple lookup 目前仍停在 `trackCount=727`，因此本次以 SoundOn 集數、GUID 與發布時間作為最新集數錨點。
+- EP728 `🎆`：SoundOn RSS 最新項目發布於 `2027-01-02T07:59:24Z`，GUID `3aed1fb0-41c1-4ef9-97c3-36bf501f3259`，音檔長度 3004 秒；Apple 公開頁面已顯示 EP728 與 728 集，但 Apple lookup 目前仍停在 `trackCount=727`，因此本次以 SoundOn 集數、GUID 與發布時間作為最新集數錨點。
 - EP727 的公開全文來自 `https://gooaye-notes.com/ep/727?tab=tx`，提供 94 個時間戳段落，約 51 分鐘；EP728 來自 `https://gooaye-notes.com/ep/728?tab=tx`，提供 92 個時間戳段落，約 50 分鐘。
 - EP727、EP728 都是非官方 AI 逐字稿，未逐句對照音檔；因公開全文已可同步，沒有下載或產生新的 MP3、raw TXT 或 raw JSON。
 

@@ -4,8 +4,8 @@
 
 - Workspace: `C:\Users\jater\Desktop\Project\googye`
 - Corpus: `C:\Users\jater\Desktop\Project\googye\transcrib\gooaye`
-- Files inspected: EP1-EP726 Markdown transcripts; public-synced Markdown currently reaches EP711, with EP712-EP726 sourced from public unofficial transcripts.
-- Count observed after refresh on 2026-12-26: 726 top-level Markdown transcripts through `EP726.md`; earlier duplicated archive files may still exist under `EP001-EP642`.
+- Files inspected: EP1-EP728 Markdown transcripts; public-synced Markdown currently reaches EP711, with EP712-EP728 sourced from public unofficial transcripts.
+- Count observed after refresh on 2027-01-02: 728 top-level Markdown transcripts through `EP728.md`; earlier duplicated archive files may still exist under `EP001-EP642`.
 
 ## Latest transcript refresh: 2026-10-07
 
@@ -1243,3 +1243,12 @@ Result:
 - EP725 and EP726 were public-source synced, so no new SoundOn MP3, raw TXT or raw JSON was generated. No new temporary MP3 needs cleanup.
 - EP725 extends the skill with company-risk versus system-beta separation, security-demand transmission versus theme crowding, known-domain model testing and the hardcore-user bias. EP726 extends it with installed-base controls, retaliation and substitution time lags, robot production verification and geopolitical position sizing.
 - Both Gooaye Notes transcripts are unofficial and have not received line-by-line human audio review. Residual risk remains for sponsor wording, proper nouns, English terms, exact figures, stock IDs, export-control claims, robot forecasts and market rumors; replace or reconcile them if a more authoritative transcript appears.
+
+## Latest transcript refresh: 2027-01-02
+
+- The local corpus now contains continuous Markdown transcripts from EP1 through EP728. The established `whatmkreallysaid.com/episodes.json` index still ends at EP711.
+- SoundOn published `EP727 | 🏈` at `2026-12-30T08:06:13Z`, GUID `2b2a1583-1f43-4d9b-8235-1c297be21ea6`, with a 3062-second enclosure; `EP728 | 🎆` at `2027-01-02T07:59:24Z`, GUID `3aed1fb0-41c1-4ef9-97c3-36bf501f3259`, with a 3004-second enclosure. Apple lookup currently reports `trackCount=727`, so RSS is the latest publication anchor.
+- The public [Gooaye Notes EP727 page](https://gooaye-notes.com/ep/727?tab=tx) supplied 94 timestamped AI-generated paragraphs for `西班牙放假反思生活，並談AI修正與EDA、RFID`; [EP728](https://gooaye-notes.com/ep/728?tab=tx) supplied 92 paragraphs for `主委聊 AI 本地化、投資瓶頸與人味價值`. The parser synchronized them into `EP727.md` and `EP728.md`.
+- EP727 and EP728 were public-source synced, so no new SoundOn MP3, raw TXT or raw JSON was generated. No new temporary MP3 needs cleanup.
+- EP727 extends the skill with AI-expectation reset versus bubble verdict, EDA policy versus substitution risk, usage versus licensing economics, non-AI application demand and forced-sale control. EP728 extends it with knowledge commoditization, absorption and delivery bottlenecks, local specialist models versus general brains, human trust and vertical integration, and taste/originality/paid delivery after AI output becomes abundant.
+- Both Gooaye Notes transcripts are unofficial and have not received line-by-line human audio review. Residual risk remains for sponsor wording, proper nouns, English/model names, exact figures, stock IDs, export-control claims, copyright references and market rumors; replace or reconcile them if a more authoritative transcript appears.

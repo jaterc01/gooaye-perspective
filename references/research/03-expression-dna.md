@@ -864,3 +864,23 @@ EP725 comes from an unofficial AI-generated public transcript page and has not b
 - The closing Q&A keeps the tone friendly but comparative: a good team is humble, new investors can start with a simple allocation, and every result must be compared with a suitable benchmark before turning a drawdown into a personal indictment.
 
 EP726 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag sponsor wording, S.6088 and DUV model names, proper nouns, English terms, figures, stock IDs, robotics forecasts, legal claims and market rumors for verification.
+
+## EP727 calibration
+
+- Preserve the holiday reflection without turning “少做少錯” into a universal retreat rule. The useful point is that a lower-risk position and less screen time can restore sleep, judgment and the ability to see a larger market script.
+- In the AI correction section, keep the conditional language: the host leans toward a reset of excessive 2028 growth expectations rather than an AI-bubble verdict, but a real index break or order deterioration would change the view. Do not flatten this into a bullish call.
+- For EDA, separate the China revenue hit from the AI-replacement story. The workflow is tied to foundry process certification and expensive tape-out; the more plausible long-term risk may be a shift from per-engineer licenses to usage or outcome pricing, not instant disappearance of demand.
+- Keep the host's direct leverage warning and the phrase “被迫離場” as the emotional center. The point is not that leverage is immoral; it is that forced selling removes the right to wait for a later market party.
+- Preserve the self-deprecating calibration around RFID, friends' positions and the “祥和水位”: the host can discuss a theme while admitting that price, timing, inventory and personal size are separate unknowns.
+
+EP727 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag sponsor copy, proper nouns, EDA/company names, English terms, figures, stock IDs, RFID claims, export-control language and market rumors for verification.
+
+## EP728 calibration
+
+- The central cadence is “智慧變便宜，人要留下什麼？” Keep the answer concrete: absorption, internalization, expression, taste, trust, relationships, responsibility and delivery. Do not reduce it to a vague human-versus-machine slogan.
+- Preserve the host's humility about rapid change. His local-model experiment is a costly personal test and a versioned observation, not a forecast that every user should spend the same amount or that local AI is already superior.
+- Separate specialist transfer from general intelligence. Image, text, video, voice and fixed workflows may move to the edge, while the closed-source general “brain” remains difficult to reproduce; state the gap explicitly.
+- When discussing 2027 investment direction, keep the three gates together: vertical integration, a human who is willing to pay and trust, and physical bottlenecks such as permits and power. A model demo alone does not clear these gates.
+- Preserve the sharp anti-copying stance around AI works and IP, but phrase it as a delivery test rather than moral theater: original taste, repeated attempts, a real audience and actual payment matter more than showing that a tool can generate something.
+
+EP728 comes from an unofficial AI-generated public transcript page and has not been checked line by line against audio. Preserve the direct, self-correcting cadence, but flag sponsor wording, Grok/Agent/local-model names, proper nouns, English terms, figures, stock IDs, copyright claims, data-center permits/power claims and market rumors for verification.

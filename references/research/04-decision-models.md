@@ -2547,3 +2547,59 @@ When rules, retaliation and supply-chain effects are not settled, leverage and f
 ## 242. Learning, benchmarking and allocation belong in one loop
 
 Beginners do not need a perfect allocation on day one, but they do need a benchmark, a time horizon and a way to compare long-term, tactical, ETF and cash decisions. Humility is a process: check assumptions, admit uncertainty and preserve room for the next decision instead of turning one drawdown into a verdict on personal ability.
+
+## EP727 model mapping
+
+- AI agents freeing time only to have new tasks fill it maps to Model 243: productivity gains must be checked against work intensity, rest and the life actually desired.
+- A market repricing 2028 growth expectations without clear demand destruction maps to Model 244: separate an expectation reset, an earnings break and an AI-bubble conclusion.
+- Cadence and Synopsys falling amid China controls, AI substitution fears and EDA licensing questions map to Model 245: separate policy revenue, process-certification moat, simulation volume and per-seat pricing.
+- RFID, Impinj and finding companies less exposed to AI supply-chain cuts map to Model 246: seek real use and volume rather than a story that merely avoids the fashionable theme.
+- Leverage, forced liquidation and the host's “Never Again” moments map to Model 247: position size buys the right to wait; survival comes before speed.
+
+## 243. Productivity gains do not automatically become rest
+
+When a tool saves time, employees may receive more work and self-employed people may invent new work. Measure whether AI changes workload, income, sleep and the target lifestyle; a higher output count alone is not a human benefit.
+
+## 244. An expectation reset is not automatically an AI bubble
+
+Markets can compress an over-optimistic 2028 growth rate and valuation multiple while real AI demand, locked-in equipment orders and component usage continue. Check the index, orders, pricing, utilization and customer behavior before calling the whole thesis broken.
+
+## 245. EDA needs a policy-risk versus substitution-risk split
+
+An EDA selloff can combine China revenue exposure, export-control headlines, generic-model substitution fears, higher simulation usage and a future shift away from per-engineer licensing. Verify foundry certification, tape-out cost, backlog, guidance and pricing architecture separately.
+
+## 246. A non-AI theme still needs real usage
+
+RFID and other application-layer companies may be less exposed to an AI supply-chain cut, but “not AI” is not a demand thesis. Track tags, readers, workflow adoption, customer rollout, inventory, shipment volume and pricing; do not confuse a useful technology with a stock catalyst.
+
+## 247. Leverage must be tested against forced exit
+
+The decisive question is not whether a leveraged position can eventually recover; it is whether the holder can survive without being forced to sell before that recovery. Size positions, keep liquidity and convert past blowups into explicit “Never Again” limits.
+
+## EP728 model mapping
+
+- Agentic AI making public knowledge cheap while absorption and expression remain scarce map to Model 248: information access is an input, not a finished capability.
+- Vertical integration, human trust and willingness to pay map to Model 249: when model outputs converge, the person and workflow around the output carry the value.
+- Closed-source general models versus local specialist models map to Model 250: transfer fixed capabilities without assuming general intelligence has been reproduced.
+- Expensive cloud experiments, local training and an offline “manual guide” map to Model 251: turn tuition into reusable tools and fallback workflows while pricing governance and maintenance.
+- AI abundance, copied IP, Steam zero-download works and taste map to Model 252: production is not demand; delivery, originality and revenue are the test.
+
+## 248. When intelligence is cheap, absorption and delivery are scarce
+
+Agentic tools can retrieve information, assemble research and produce drafts for almost anyone. The bottleneck becomes how much the user can absorb, internalize, explain and deliver; evaluate the person's judgment and communication rather than the volume of generated knowledge.
+
+## 249. AI value returns to people, vertical context and payment
+
+If several providers can show similar model output, the buyer still chooses based on trust, comfort, domain understanding, accountability and willingness to pay. A durable AI business needs a vertical workflow and a human relationship that turn capability into a paid result.
+
+## 250. Edge specialization is not a general brain
+
+Local models can carry image, text, video, audio or fixed-task skills while a closed-source general model remains the difficult coordinator. Separate portable specialist capability from general reasoning and orchestration; a successful LoRA or workflow is not proof of full model replication.
+
+## 251. Convert AI tuition into reusable offline optionality
+
+High-cost cloud experiments have value when they leave behind trained specialist models, data, permissions, manuals, APIs and an offline fallback. The economic test includes compute cost, copyright, data governance, maintenance, security and whether the workflow serves more than one enthusiastic user.
+
+## 252. Abundant output makes taste, originality and payment the gate
+
+AI can create images, games and films quickly, but copied IP, a demo or an upload does not prove that anyone will watch, play or pay. Track original taste, repeated failure, customer discovery, delivery quality, legal exposure and revenue before calling production capability a business.
